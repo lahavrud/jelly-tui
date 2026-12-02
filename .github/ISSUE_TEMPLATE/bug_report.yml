@@ -1,0 +1,54 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Continue Watching
+        2. Play an episode
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: jelly-tui version
+      description: Output of `jelly-tui --version`
+    validations:
+      required: true
+  - type: input
+    id: jellyfin-version
+    attributes:
+      label: Jellyfin server version
+      placeholder: "12.4"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS, terminal and mpv version
+      placeholder: "Arch Linux, kitty 0.40, mpv 0.40"
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Online or offline?
+      options:
+        - Online (streaming)
+        - Offline (downloads)
+        - Both / not sure
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant log output. Remove server URLs, usernames and tokens first.
+      render: text

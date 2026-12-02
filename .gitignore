@@ -1,0 +1,20 @@
+# Build output
+/jelly-tui
+/dist/
+*.exe
+*.test
+*.out
+
+# Local state and secrets
+*.db
+*.db-journal
+*.token
+.env*
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Personal Claude Code instructions
+CLAUDE.local.md
